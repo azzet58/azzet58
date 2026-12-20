@@ -27,4 +27,4 @@ Built with Next.js, Tailwind CSS, TypeScript, Framer Motion and Resend.
 
 ### Currently
 
-Open to Junior Frontend Developer roles in the Netherlands.
+Open to Junior Frontend / Web Developer roles in the Netherlands.
